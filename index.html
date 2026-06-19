@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>AR Sunglasses Try-On</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ar-container">
+        <div class="ar-header">🕶️ AR Sunglasses Try-On</div>
+
+        <div id="videoContainer" class="video-container">
+            <video id="video" autoplay playsinline muted></video>
+            <canvas id="canvas"></canvas>
+            <div class="loading-spinner" id="spinner"></div>
+        </div>
+
+        <div class="glasses-selector" id="glassesSelector">
+            <button class="glasses-option active" data-model="classic-black">Classic Black</button>
+            <button class="glasses-option" data-model="aviator-gold">Aviator Gold</button>
+            <button class="glasses-option" data-model="cat-eye">Cat Eye</button>
+            <button class="glasses-option" data-model="round-tortoise">Round Tort</button>
+        </div>
+
+        <div class="controls">
+            <button class="btn-primary" id="startBtn">Start Camera</button>
+            <button class="btn-secondary" id="stopBtn" disabled>Stop Camera</button>
+            <button class="btn-secondary" id="flipBtn" disabled>Flip Camera</button>
+            <button class="btn-primary" id="captureBtn" disabled>Capture Photo</button>
+        </div>
+
+        <div class="error" id="error"></div>
+        <div class="info">📱 Works best with good lighting. Keep your face centered.</div>
+    </div>
+
+    <!-- Minimal initial load -->
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
